@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Privacy Auditor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔐 Social Media Privacy Auditor</h1>
+    <p class="subtitle">Analyze your social media privacy strength instantly</p>
+
+    <div class="card">
+
+        <label>1. Profile Visibility</label>
+        <select id="profile">
+            <option value="0">Public</option>
+            <option value="7">Friends Only</option>
+            <option value="10">Private</option>
+        </select>
+
+        <label>2. Post Visibility</label>
+        <select id="posts">
+            <option value="0">Everyone</option>
+            <option value="6">Friends Only</option>
+            <option value="10">Only Me</option>
+        </select>
+
+        <label>3. Friend Requests</label>
+        <select id="friends">
+            <option value="0">Anyone Can Send</option>
+            <option value="5">Filtered</option>
+            <option value="10">No Unknown Requests</option>
+        </select>
+
+        <label>4. Location Sharing</label>
+        <select id="location">
+            <option value="0">Always ON</option>
+            <option value="5">Sometimes</option>
+            <option value="10">OFF</option>
+        </select>
+
+        <label>5. Search Engine Visibility</label>
+        <select id="search">
+            <option value="0">Visible</option>
+            <option value="10">Hidden</option>
+        </select>
+
+        <button onclick="checkPrivacy()">Check Privacy Score</button>
+
+    </div>
+
+    <div class="result-box">
+        <div id="resultText"></div>
+
+        <div class="progress-bar">
+            <div id="progress"></div>
+        </div>
+
+        <div id="suggestions"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
